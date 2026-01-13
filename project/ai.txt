@@ -1,0 +1,11 @@
+I forgot how you print on the same line using different print statements, so I used ChatGPT to remind me of end and sep. My question was as it follows:
+"how do i make this print statement to not have a \n at the end? so the following print will print out in the same line?
+print(f"ID: {details[0]}, Name: {details[1]}, Teachers:")"
+
+I also tried to make the random generator of the ID more efficient, but it generated something worse then what I did.
+
+My first GetDate() function was sometimes working and sometimes not. It was running by recursion, calling itself again and asking for a new input whenever the date was incorrect. I am not sure what was the problem, but ChatGPT recommended I use a loop instead of recursion, saying it is "safer and cleaner". This advice also helped with the Menu(), because firstly I was calling it everytime I was ending one of the 5 methods and I realised it might cause some problems.
+
+I also used Copilot, as I have inline suggestions implemented in my IDE. It is not a good practice for learning, but I only use it for repetitive task. In the project, I mainly used it to autocomplete printing statements or to finish obvious structures that looked and worked very similarly to previous coded ones. Its logic lowkey sucks and I anyway reached the free amount of inline suggestions quota halfway through.
+
+Kiitos
